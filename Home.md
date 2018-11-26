@@ -7,6 +7,7 @@ Used framework  http://materializecss.com/
 Modified to dark by BoyMechanicus and others
 
 Followed suggestion from [tcitworld's gist](https://gist.github.com/tcitworld/28eb68ae1c676fa35fe823f4a1530937)
+Currently working with wallabag 2.3.3
 
 Todo:
  * ~~div main black~~
