@@ -6,7 +6,9 @@ Used framework  http://materializecss.com/
 
 Modified to dark by BoyMechanicus and others
 
-Followed suggestion from [tcitworld's gist](https://gist.github.com/tcitworld/28eb68ae1c676fa35fe823f4a1530937)
+![screenshot](https://raw.githubusercontent.com/BoyMechanicus/Dark-Material/master/src/Wallabag/CoreBundle/Resources/views/themes/darkmateria/screenshot.jpg)
+
+Followed direction from [tcitworld's gist](https://gist.github.com/tcitworld/28eb68ae1c676fa35fe823f4a1530937)
 Currently working with wallabag 2.3.3
 
 Todo:
