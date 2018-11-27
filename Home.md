@@ -36,3 +36,7 @@ Todo:
  * export
 
 * Move to 2.3.4
+
+Optional:
+* Shadows?
+  * color?
