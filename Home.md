@@ -35,3 +35,4 @@ Todo:
  * filters
  * export
 
+* Move to 2.3.4
